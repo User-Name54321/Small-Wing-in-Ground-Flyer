@@ -8,17 +8,9 @@ description: "A prototype remote-controlled ground effect aircraft designed to a
 
 created\_at: "2026-12-10"
 
-total\_time: "0h"
+total\_time: "1.5h"
 
 \---
-
----
-title: "Small Ground Effect Flyer"
-github: "https://github.com/User-Name54321/Small-Wing-in-Ground-Flyer"
-description: "This is a moderate sized RC aircraft which is designed to take advantage of the ground effect. Taking advantage of the ground effect requires a few specific design choices, and comes with a set of distinct challenges (such as gusts, control surface design, and more). This seems interesting to me, so I thought I would explore it."
-created_at: "2026-12-10"
-total_time: "1h 30m"
----
 
 # December 10, 2026: Started Basic Fuselage Design
 
