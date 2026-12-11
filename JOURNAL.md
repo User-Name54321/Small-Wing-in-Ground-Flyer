@@ -1,4 +1,4 @@
-\---
+---
 
 title: "Small Ground Effect Flyer"
 
@@ -10,7 +10,7 @@ created\_at: "2026-12-10"
 
 total\_time: "1.5h"
 
-\---
+---
 
 # December 10, 2026: Started Basic Fuselage Design
 
