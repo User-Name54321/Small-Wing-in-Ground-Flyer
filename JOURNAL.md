@@ -8,7 +8,7 @@ description: "A prototype remote-controlled ground effect aircraft designed to a
 
 created at: "2026-12-10"
 
-total time: "5h"
+total_time: "6h"
 ---
 
 # December 10, 2026: Started Basic Fuselage Design
@@ -43,8 +43,14 @@ I also started laying out a simple PCB which I will use to mount the flight cont
 
 **Total time spent: 3h 30m**
 
+# December 17, 2026: Flight Controller PCB Prototype Created
+<!-- fabricate:entry 6732 -->
 
+Today (and over the past few days), I started thinking about how I want to manage the control surfaces and flight control of my craft. 
+I'm thinking that I will use an ESP32 microcontroller (which I already have on hand) to communicate with whatever controller I decide to use, and also to control the servos which will operate the control surfaces. I want to try to make this PCB as cheap as possible, so I tried to make it as small as possible. However, this really didn't work. I also forgot to add mounting holes until afterwards, though I think they are in an alright spot.
+I added connections for a hall effect sensor and an airspeed sensor, because they would make it easier to manage semi-autonomous flight. However, the airspeed sensor is quite expensive, so I'm not sure if I will end up installing it.
 
+![](https://fabricate.hackclub-assets.com/edb5bdb0e7490fc8a498e25255831d6637849d796041933174da047c4530f5d2/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/020144282f30bac08156f7c85a520ea4d5d846be851f8dc96813b4db91e3743b/image-png/image.png)
 
-
-
+**Total time spent: 1h**
